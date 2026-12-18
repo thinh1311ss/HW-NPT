@@ -1,0 +1,5 @@
+beautifulsoup4==4.14.3
+openai==3.24.0
+markdownify==1.2.2
+python-dotenv==1.2.2
+requests==2.34.2
