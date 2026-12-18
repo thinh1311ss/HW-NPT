@@ -1,0 +1,35 @@
+Docker server 29.5.2
+Local Docker verification | macOS | 2026-12-18T01:08:47Z
+$ docker build -t hw-npt:verify-200-010837 .
+Successfully built 2a572b8c4b31
+Successfully tagged hw-npt:verify-200-010837
+$ docker run --rm --network none hw-npt:verify-200-010837 python --version
+Python 3.11.18
+$ docker run --rm --network none hw-npt:verify-200-010837 python -m unittest discover -s tests -v
+test_chunk_overlap_keeps_whole_paragraph (test_cleaner.CleanerTests.test_chunk_overlap_keeps_whole_paragraph) ... ok
+test_empty_body_is_rejected (test_cleaner.CleanerTests.test_empty_body_is_rejected) ... ok
+test_heading_link_code_no_chrome (test_cleaner.CleanerTests.test_heading_link_code_no_chrome) ... ok
+test_long_paragraph_and_code_are_bounded (test_cleaner.CleanerTests.test_long_paragraph_and_code_are_bounded) ... ok
+test_short_document_and_too_small_limit (test_cleaner.CleanerTests.test_short_document_and_too_small_limit) ... ok
+test_stop_when_source_is_incomplete (test_cleaner.CleanerTests.test_stop_when_source_is_incomplete) ... ok
+test_uses_only_the_ordered_list_and_fills_gaps_from_next_page (test_cleaner.CleanerTests.test_uses_only_the_ordered_list_and_fills_gaps_from_next_page) ... ok
+test_ask_uses_existing_store_without_sync (test_delta.DeltaTests.test_ask_uses_existing_store_without_sync) ... ok
+test_classification (test_delta.DeltaTests.test_classification) ... ok
+test_empty_question_never_starts_a_sync (test_delta.DeltaTests.test_empty_question_never_starts_a_sync) ... ok
+test_failed_index_does_not_count_as_embedded (test_delta.DeltaTests.test_failed_index_does_not_count_as_embedded) ... ok
+test_first_upload_and_repeat_with_remote_state (test_delta.DeltaTests.test_first_upload_and_repeat_with_remote_state) ... ok
+test_lookup_ambiguous_store (test_delta.DeltaTests.test_lookup_ambiguous_store) ... ok
+test_pending_file_is_polled_before_deciding_to_upload (test_delta.DeltaTests.test_pending_file_is_polled_before_deciding_to_upload) ... ok
+test_resume_missing_failed_and_duplicate (test_delta.DeltaTests.test_resume_missing_failed_and_duplicate) ... ok
+test_safely_replace_after_upload (test_delta.DeltaTests.test_safely_replace_after_upload) ... ok
+test_saved_articles_do_not_refetch_or_change (test_delta.DeltaTests.test_saved_articles_do_not_refetch_or_change) ... ok
+test_skip_without_writes (test_delta.DeltaTests.test_skip_without_writes) ... ok
+test_store_lookup_cannot_create_during_question (test_delta.DeltaTests.test_store_lookup_cannot_create_during_question) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.064s
+
+OK
+$ docker run --rm hw-npt:verify-200-010837 python main.py --dry-run
+[SCRAPE] articles=200 chunks_created=483
+[DRY RUN] No OpenAI calls or uploads.

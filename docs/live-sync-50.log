@@ -1,0 +1,124 @@
+OpenAI Vector Stores | Python 3.12.15 | macOS | openai 3.24.0
+Input: 50 saved public OptiSigns Markdown articles from Zendesk, 145 Python chunks.
+The store ID has been omitted. Each run used the same existing local input.
+
+2026-12-18T00:40:18+00:00 | python main.py --from-local
+[LOCAL] articles=50 chunks_created=145
+[STORE] kb-npt-sync-v1 [ID omitted]
+[ARTICLE] id=10259143299219 added uploaded=1/1
+[ARTICLE] id=1500002042241 added uploaded=3/3
+[ARTICLE] id=1500002383502 added uploaded=1/1
+[ARTICLE] id=11784310183571 added uploaded=3/3
+[ARTICLE] id=1500009382101 added uploaded=1/1
+[ARTICLE] id=16364134190355 added uploaded=1/1
+[ARTICLE] id=13097501958291 added uploaded=5/5
+[ARTICLE] id=20153471319187 added uploaded=1/1
+[ARTICLE] id=1500012522362 added uploaded=5/5
+[ARTICLE] id=18823504383891 added uploaded=2/2
+[ARTICLE] id=20428606424723 added uploaded=1/1
+[ARTICLE] id=25127398699667 added uploaded=1/1
+[ARTICLE] id=17639078588691 added uploaded=6/6
+[ARTICLE] id=27463953562899 added uploaded=2/2
+[ARTICLE] id=28026588373139 added uploaded=2/2
+[ARTICLE] id=28115946505107 added uploaded=1/1
+[ARTICLE] id=29465595849235 added uploaded=1/1
+[ARTICLE] id=28421615261971 added uploaded=2/2
+[ARTICLE] id=22875592994195 added uploaded=7/7
+[ARTICLE] id=32129032857875 added uploaded=3/3
+[ARTICLE] id=28295104605843 added uploaded=6/6
+[ARTICLE] id=360016376793 added uploaded=1/1
+[ARTICLE] id=34087061669523 added uploaded=3/3
+[ARTICLE] id=35577511423635 added uploaded=5/5
+[ARTICLE] id=360016388733 added uploaded=2/2
+[ARTICLE] id=360025661053 added uploaded=1/1
+[ARTICLE] id=360016484473 added uploaded=1/1
+[ARTICLE] id=360016174554 added uploaded=6/6
+[ARTICLE] id=360037965133 added uploaded=3/3
+[ARTICLE] id=360037391854 added uploaded=3/3
+[ARTICLE] id=360042143333 added uploaded=1/1
+[ARTICLE] id=360041638433 added uploaded=3/3
+[ARTICLE] id=360044614514 added uploaded=1/1
+[ARTICLE] id=360041222994 added uploaded=3/3
+[ARTICLE] id=360026559573 added uploaded=5/5
+[ARTICLE] id=360049156234 added uploaded=1/1
+[ARTICLE] id=360049919933 added uploaded=1/1
+[ARTICLE] id=360056356414 added uploaded=1/1
+[ARTICLE] id=360058259834 added uploaded=2/2
+[ARTICLE] id=42313875427859 added uploaded=2/2
+[ARTICLE] id=40671590645651 added uploaded=3/3
+[ARTICLE] id=360048914673 added uploaded=6/6
+[ARTICLE] id=360047275934 added uploaded=4/4
+[ARTICLE] id=56987330525587 added uploaded=5/5
+[ARTICLE] id=54095075680275 added uploaded=5/5
+[ARTICLE] id=58092679349907 added uploaded=5/5
+[ARTICLE] id=57688527779219 added uploaded=5/5
+[ARTICLE] id=58353855836307 added uploaded=3/3
+[ARTICLE] id=8098889840531 added uploaded=3/3
+[ARTICLE] id=6604468198291 added uploaded=6/6
+[SYNC] added=50 updated=0 skipped=0 incomplete=0
+[EMBEDDING] files_uploaded=145 chunks_embedded=145
+Exit 0
+[VERIFY] total=145 completed=145 matched_expected_names=145
+2026-12-18T00:50:52+00:00 | Verified
+
+2026-12-18T00:50:56+00:00 | python main.py --from-local
+[LOCAL] articles=50 chunks_created=145
+[STORE] kb-npt-sync-v1 [ID omitted]
+[ARTICLE] id=10259143299219 skipped uploaded=0/1
+[ARTICLE] id=11784310183571 skipped uploaded=0/3
+[ARTICLE] id=13097501958291 skipped uploaded=0/5
+[ARTICLE] id=1500002042241 skipped uploaded=0/3
+[ARTICLE] id=1500002383502 skipped uploaded=0/1
+[ARTICLE] id=17639078588691 skipped uploaded=0/6
+[ARTICLE] id=18823504383891 skipped uploaded=0/2
+[ARTICLE] id=20153471319187 skipped uploaded=0/1
+[ARTICLE] id=20428606424723 skipped uploaded=0/1
+[ARTICLE] id=22875592994195 skipped uploaded=0/7
+[ARTICLE] id=25127398699667 skipped uploaded=0/1
+[ARTICLE] id=27463953562899 skipped uploaded=0/2
+[ARTICLE] id=1500009382101 skipped uploaded=0/1
+[ARTICLE] id=28115946505107 skipped uploaded=0/1
+[ARTICLE] id=28026588373139 skipped uploaded=0/2
+[ARTICLE] id=28421615261971 skipped uploaded=0/2
+[ARTICLE] id=29465595849235 skipped uploaded=0/1
+[ARTICLE] id=16364134190355 skipped uploaded=0/1
+[ARTICLE] id=32129032857875 skipped uploaded=0/3
+[ARTICLE] id=35577511423635 skipped uploaded=0/5
+[ARTICLE] id=34087061669523 skipped uploaded=0/3
+[ARTICLE] id=360016376793 skipped uploaded=0/1
+[ARTICLE] id=360016388733 skipped uploaded=0/2
+[ARTICLE] id=360016484473 skipped uploaded=0/1
+[ARTICLE] id=360025661053 skipped uploaded=0/1
+[ARTICLE] id=360026559573 skipped uploaded=0/5
+[ARTICLE] id=360016174554 skipped uploaded=0/6
+[ARTICLE] id=1500012522362 skipped uploaded=0/5
+[ARTICLE] id=360041222994 skipped uploaded=0/3
+[ARTICLE] id=360041638433 skipped uploaded=0/3
+[ARTICLE] id=360042143333 skipped uploaded=0/1
+[ARTICLE] id=360044614514 skipped uploaded=0/1
+[ARTICLE] id=360037391854 skipped uploaded=0/3
+[ARTICLE] id=360048914673 skipped uploaded=0/6
+[ARTICLE] id=360049156234 skipped uploaded=0/1
+[ARTICLE] id=360049919933 skipped uploaded=0/1
+[ARTICLE] id=360056356414 skipped uploaded=0/1
+[ARTICLE] id=360037965133 skipped uploaded=0/3
+[ARTICLE] id=40671590645651 skipped uploaded=0/3
+[ARTICLE] id=42313875427859 skipped uploaded=0/2
+[ARTICLE] id=360047275934 skipped uploaded=0/4
+[ARTICLE] id=54095075680275 skipped uploaded=0/5
+[ARTICLE] id=57688527779219 skipped uploaded=0/5
+[ARTICLE] id=28295104605843 skipped uploaded=0/6
+[ARTICLE] id=58353855836307 skipped uploaded=0/3
+[ARTICLE] id=56987330525587 skipped uploaded=0/5
+[ARTICLE] id=8098889840531 skipped uploaded=0/3
+[ARTICLE] id=6604468198291 skipped uploaded=0/6
+[ARTICLE] id=360058259834 skipped uploaded=0/2
+[ARTICLE] id=58092679349907 skipped uploaded=0/5
+[SYNC] added=0 updated=0 skipped=50 incomplete=0
+[EMBEDDING] files_uploaded=0 chunks_embedded=0
+Exit 0
+[VERIFY] total=145 completed=145 matched_expected_names=145
+[VERIFY] Same file IDs and statuses on repeat
+2026-12-18T00:51:01+00:00 | Verified
+
+[READBACK] 145/145 parsed files matched the original Markdown chunks after whitespace normalization.
