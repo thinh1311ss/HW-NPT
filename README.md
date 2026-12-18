@@ -22,7 +22,7 @@ python main.py --ask
 
 The first command syncs changed articles to OpenAI. The second asks the sample question below.
 
-Python splits Markdown by section into chunks of up to 450 words. Each includes the title, source URL and up to 60 words of overlap to preserve context.
+The [Python splitter](src/cleaner.py#L114-L133) favors section breaks and keeps the title and source URL in each chunk. The 20 most recently updated articles in the [original 50](docs/live-sync-50.log) averaged 863 words. With up to **60 words of overlap**, a **450-word cap** produced 54 chunks versus 62 at 400. At 450, raising the overlap limit from 30 to 60 words let all 34 adjacent pairs share body text, up from 29, without adding chunks.
 
 ## Daily job
 
